@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavasecco Diandrea – Lavanderia e Tintoria a Capriolo (BS) dal 1983</title>
+<meta name="description" content="Lavasecco Diandrea: lavanderia e tintoria di famiglia a Capriolo (BS) dal 1983. Lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni sartoriali. 4,7★ su Google, Via Calepio 53/A.">
+<meta name="theme-color" content="#16212C">
+<link rel="canonical" href="https://lavasecco-diandrea.netlify.app/">
+<link rel="icon" type="image/png" href="logo.png">
+
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Lavasecco Diandrea – Lavanderia e Tintoria a Capriolo dal 1983">
+<meta property="og:description" content="Lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni sartoriali a conduzione familiare. 4,7★ su Google.">
+<meta property="og:url" content="https://lavasecco-diandrea.netlify.app/">
+<meta property="og:image" content="logo.png">
+<meta property="og:locale" content="it_IT">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DryCleaningOrLaundry",
+  "name": "Lavasecco Diandrea",
+  "@id": "https://lavasecco-diandrea.netlify.app/",
+  "url": "https://lavasecco-diandrea.netlify.app/",
+  "telephone": "+39-378-091-9691",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via Calepio, 53/A",
+    "addressLocality": "Capriolo",
+    "postalCode": "25031",
+    "addressRegion": "BS",
+    "addressCountry": "IT"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 45.6398423,
+    "longitude": 9.9303004
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "15"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "15:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "12:15" }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --ink:#16212C;
+  --ink-2:#223140;
+  --paper:#EEF0EC;
+  --paper-2:#E4E8E0;
+  --brand-blue:#00ACF0;
+  --brand-blue-deep:#245063;
+  --slate:#5C7267;
+  --thread:#8B3A3A;
+  --text-dark:#1B2420;
+  --text-light:#F3F4F1;
+  --font-display:'Fraunces', serif;
+  --font-body:'IBM Plex Sans', sans-serif;
+  --font-mono:'IBM Plex Mono', monospace;
+  --container:1120px;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+section[id]{ scroll-margin-top:90px; }
+body{
+  margin:0;
+  font-family:var(--font-body);
+  color:var(--text-dark);
+  background:var(--paper);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+h1,h2,h3{ font-family:var(--font-display); margin:0 0 .4em; line-height:1.12; font-weight:600; }
+p{ margin:0 0 1em; }
+.container{ max-width:var(--container); margin:0 auto; padding:0 24px; }
+
+.skip-link{ position:absolute; left:-9999px; top:auto; background:var(--brand-blue); color:var(--ink); padding:12px 18px; z-index:200; border-radius:8px; font-weight:600; }
+.skip-link:focus{ left:16px; top:16px; }
+.avviso{ background:var(--thread); color:#fff; }
+.avviso-inner{ padding:12px 24px; text-align:center; font-weight:600; font-size:.92rem; }
+a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outline-offset:3px; }
+
+.eyebrow{ font-family:var(--font-display); font-style:italic; font-weight:600; letter-spacing:.02em; color:var(--ink); font-size:1.05rem; display:inline-block; margin-bottom:.5em; }
+.section-dark .eyebrow{ color:var(--brand-blue); }
+
+.btn{ display:inline-flex; align-items:center; gap:8px; padding:14px 26px; border-radius:999px; font-weight:600; font-size:.95rem; transition:transform .15s ease, box-shadow .15s ease; }
+.btn-primary{ background:var(--brand-blue); color:var(--ink); }
+.btn-primary:hover{ transform:translateY(-2px); box-shadow:0 12px 22px -10px rgba(0,172,240,.5); }
+.btn-ghost{ border:2px solid currentColor; }
+.hours-card .btn-primary{ margin-top:22px; }
+
+/* Topbar */
+.topbar{ position:sticky; top:0; z-index:60; background:rgba(22,33,44,.94); backdrop-filter:blur(6px); border-bottom:1px solid rgba(255,255,255,.08); }
+.topbar-inner{ max-width:var(--container); margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; gap:18px; position:relative; }
+.brand{ font-family:var(--font-display); font-weight:600; font-size:1.15rem; color:var(--brand-blue); white-space:nowrap; display:inline-flex; align-items:center; gap:10px; }
+.brand-logo{ height:38px; width:auto; display:block; border-radius:50%; }
+.brand span{ font-style:italic; font-weight:500; }
+.nav{ display:flex; gap:26px; font-size:.92rem; }
+.nav a{ color:rgba(255,255,255,.82); }
+.nav a:hover{ color:var(--brand-blue); }
+.call-pill{ background:var(--brand-blue); color:var(--ink); font-weight:600; font-size:.86rem; padding:9px 16px; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; gap:7px; white-space:nowrap; min-height:44px; }
+.menu-toggle{ display:none; width:34px; height:34px; background:none; border:none; cursor:pointer; padding:0; flex-direction:column; justify-content:center; gap:5px; }
+.menu-toggle span{ display:block; width:100%; height:2px; background:#fff; border-radius:2px; }
+
+/* Hero */
+.hero{ background:radial-gradient(1100px 600px at 75% -10%, var(--ink-2), var(--ink) 60%); color:var(--text-light); padding:72px 0 88px; }
+.hangtag{ max-width:480px; margin:0 auto; background:var(--paper); color:var(--text-dark); border-radius:18px; border:2px dashed rgba(27,36,32,.28); padding:50px 36px 42px; position:relative; text-align:center; transform:rotate(-2deg); box-shadow:0 30px 60px -22px rgba(0,0,0,.55); }
+.hangtag-hole{ position:absolute; top:18px; left:30px; width:14px; height:14px; border-radius:50%; background:var(--ink); box-shadow:inset 0 2px 4px rgba(0,0,0,.5); }
+.hangtag h1{ font-size:clamp(2.1rem,6vw,3rem); color:var(--brand-blue); }
+.hero-sub{ font-size:1.05rem; color:var(--ink-2); max-width:34ch; margin-left:auto; margin-right:auto; }
+.rating-line{ font-family:var(--font-mono); font-size:.85rem; color:var(--slate); }
+.hero-cta{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:18px; }
+
+/* Sections */
+.section{ padding:88px 0; }
+.section-head{ max-width:640px; }
+.section-head p{ font-size:1.05rem; }
+.section-dark{ background:var(--ink); color:var(--text-light); }
+.section-dark h2{ color:#fff; }
+.section-alt{ background:var(--paper-2); }
+
+/* Chi siamo */
+.stat-row{ display:flex; gap:40px; flex-wrap:wrap; margin-top:36px; }
+.stat strong{ display:block; font-family:var(--font-display); font-size:1.9rem; color:#fff; font-weight:600; }
+.stat span{ font-family:var(--font-mono); font-size:.8rem; color:var(--brand-blue); }
+
+/* Servizi */
+.services-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:22px; margin-top:44px; }
+.tag-card{ background:var(--paper); color:var(--text-dark); border-radius:14px; border:2px dashed rgba(27,36,32,.22); padding:30px 24px 26px; position:relative; transition:transform .2s ease, box-shadow .2s ease; }
+.tag-card:hover{ transform:translateY(-4px) rotate(-1deg); box-shadow:0 22px 40px -18px rgba(0,0,0,.4); }
+.tag-card .hangtag-hole{ top:14px; left:18px; width:10px; height:10px; }
+.tag-card svg{ width:40px; height:40px; color:var(--brand-blue-deep); margin-bottom:16px; margin-top:6px; }
+.tag-card h3{ font-size:1.12rem; margin-bottom:.35em; }
+.tag-card p{ font-size:.92rem; color:rgba(27,36,32,.75); margin:0; }
+
+/* Recensioni */
+.rating-block{ display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin:32px 0 26px; }
+.rating-number{ font-family:var(--font-display); font-size:4rem; font-weight:600; line-height:1; }
+.rating-stars{ color:var(--brand-blue-deep); font-size:1.3rem; letter-spacing:.06em; }
+.rating-count{ font-family:var(--font-mono); font-size:.85rem; color:var(--slate); }
+.theme-tags{ display:flex; flex-wrap:wrap; gap:10px; margin:26px 0 30px; }
+.theme-tag{ font-family:var(--font-mono); font-size:.8rem; padding:8px 16px; border:1.5px dashed var(--slate); border-radius:999px; color:var(--ink-2); }
+
+/* Dove siamo */
+.location-grid{ display:grid; grid-template-columns:1.2fr 1fr; gap:30px; align-items:stretch; margin-top:40px; }
+.map-frame{ border-radius:16px; overflow:hidden; border:3px solid var(--brand-blue); min-height:340px; }
+.map-frame iframe{ width:100%; height:100%; min-height:340px; border:0; display:block; }
+.hours-card{ background:var(--paper); color:var(--text-dark); border-radius:16px; padding:32px 28px; }
+.status{ display:inline-flex; align-items:center; gap:8px; font-weight:600; padding:6px 14px; border-radius:999px; font-size:.85rem; margin-bottom:22px; background:rgba(92,114,103,.15); color:var(--slate); }
+.status.is-closed{ background:rgba(139,58,58,.12); color:var(--thread); }
+.status::before{ content:""; width:8px; height:8px; border-radius:50%; background:currentColor; }
+.hours-row{ display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px dashed rgba(27,36,32,.2); font-family:var(--font-mono); font-size:.9rem; }
+.hours-row:last-of-type{ border-bottom:none; }
+.contact-line{ margin-top:18px; font-family:var(--font-mono); font-size:.92rem; }
+.contact-line a{ color:var(--ink); font-weight:600; text-decoration:underline; text-decoration-color:var(--brand-blue-deep); text-underline-offset:3px; }
+
+/* Footer */
+.footer{ background:var(--ink); color:var(--text-light); padding:52px 0 34px; text-align:center; }
+.footer address{ font-style:normal; font-family:var(--font-mono); font-size:.86rem; color:rgba(243,244,241,.75); line-height:1.9; margin-top:16px; }
+.footer .fine-print{ margin-top:26px; font-size:.76rem; color:rgba(243,244,241,.45); }
+
+/* Reveal + motion */
+.reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+.reveal.is-visible{ opacity:1; transform:translateY(0); }
+@media (prefers-reduced-motion:reduce){
+  .reveal{ opacity:1!important; transform:none!important; transition:none!important; }
+  html{ scroll-behavior:auto!important; }
+}
+
+/* Responsive */
+@media (max-width:860px){
+  .location-grid{ grid-template-columns:1fr; }
+}
+@media (max-width:780px){
+  .nav{ display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; background:var(--ink); padding:20px 24px; gap:16px; border-bottom:1px solid rgba(255,255,255,.08); }
+  .nav.is-open{ display:flex; }
+  .menu-toggle{ display:inline-flex; }
+  .section{ padding:60px 0; }
+  .hero{ padding:56px 0 64px; }
+  .hangtag{ padding:40px 24px 34px; }
+  .topbar-inner{ gap:10px; padding:12px 16px; }
+  .brand{ font-size:0.98rem; gap:7px; }
+  .brand-logo{ height:30px; }
+  .call-pill-text{ display:none; }
+  .call-pill{ padding:10px; min-width:44px; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<div id="avviso-chiusura" class="avviso" hidden>
+  <div class="container avviso-inner">
+    <span class="avviso-testo"></span>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand"><img src="logo.png" alt="Logo Lavasecco Diandrea" class="brand-logo">Lavasecco <span>Diandrea</span></a>
+    <nav class="nav" id="mainNav">
+      <a href="#chi-siamo">Chi Siamo</a>
+      <a href="#servizi">Servizi</a>
+      <a href="#recensioni">Recensioni</a>
+      <a href="#dove-siamo">Dove Siamo</a>
+    </nav>
+    <a class="call-pill" href="tel:+393780919691" aria-label="Chiama il numero 378 091 9691">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 2.5a12 12 0 006 6L17 15l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+      <span class="call-pill-text">378 091 9691</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Apri menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hangtag reveal">
+      <span class="hangtag-hole"></span>
+      <p class="eyebrow">Dal 1983</p>
+      <h1>Lavasecco<br>Diandrea</h1>
+      <p class="hero-sub">Lavanderia e tintoria di famiglia, con piccole riparazioni sartoriali, nel cuore della Franciacorta</p>
+      <p class="rating-line">4,7 ★ su Google · 15 recensioni</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:+393780919691">Chiama ora</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavasecco+Diandrea,+Via+Calepio+53A,+25031+Capriolo+BS&amp;destination_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Vieni a trovarci</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="chi-siamo">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Chi siamo</p>
+      <h2>Cura artigianale per ogni capo, da oltre quarant'anni</h2>
+      <p>Dal 1983 la famiglia Diandrea si prende cura dei tuoi capi con la stessa dedizione di sempre. Uniamo l'esperienza di una lavanderia storica a un'attenzione sartoriale ai dettagli: lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni, per restituire ogni capo come nuovo.</p>
+    </div>
+    <div class="stat-row reveal">
+      <div class="stat"><strong>40+</strong><span>anni di esperienza</span></div>
+      <div class="stat"><strong>4,7★</strong><span>valutazione Google</span></div>
+      <div class="stat"><strong>5</strong><span>servizi su misura</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="servizi">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Servizi</p>
+      <h2>Ogni trattamento, come un'etichetta di cura</h2>
+      <p>Cinque servizi pensati per la vita quotidiana e per i capi più delicati.</p>
+    </div>
+    <div class="services-grid">
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="14"/></svg>
+        <h3>Lavaggio a Secco</h3>
+        <p>Per abiti da cerimonia, piumini e tessuti pregiati che richiedono una pulizia professionale senza acqua.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16 L33 16 L29 30 A4 4 0 0 1 25 33 L15 33 A4 4 0 0 1 11 30 Z"/><path d="M11 21 Q14 18 17 21 T23 21 T29 21"/></svg>
+        <h3>Lavaggio ad Acqua</h3>
+        <p>Lavaggio accurato di capi e biancheria quotidiana, con prodotti selezionati per rispettare le fibre.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 28 Q9 14 22 13 L28 13 A5 5 0 0 1 33 18 L33 24 Q33 28 29 28 Z"/><line x1="9" y1="28" x2="33" y2="28"/><circle cx="20" cy="20" r="1.2" fill="currentColor" stroke="none"/><circle cx="25" cy="20" r="1.2" fill="currentColor" stroke="none"/></svg>
+        <h3>Stiratura</h3>
+        <p>Camicie, pantaloni e biancheria stirati a mano, pronti da indossare o da riporre in armadio.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 8 C20 8 12 19 12 25 a8 8 0 0 0 16 0 C28 19 20 8 20 8 Z"/></svg>
+        <h3>Tintoria</h3>
+        <p>Ridiamo colore e vita ai capi sbiaditi, con trattamenti di tintura professionale.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="30" x2="30" y2="12"/><circle cx="30" cy="12" r="2.5"/><path d="M12 30 Q6 30 6 24 Q6 20 10 21"/></svg>
+        <h3>Piccole Riparazioni Sartoriali</h3>
+        <p>Orli, aggiustamenti su misura e piccoli ritocchi per far durare più a lungo i tuoi vestiti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="recensioni">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Recensioni</p>
+      <h2>La fiducia dei nostri clienti</h2>
+    </div>
+    <div class="rating-block reveal">
+      <span class="rating-number">4,7</span>
+      <div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-count">15 recensioni su Google</div>
+      </div>
+    </div>
+    <p class="reveal">Chi lascia una recensione racconta quasi sempre la stessa storia: qualità, gentilezza e serietà, capo dopo capo — con onestà ed efficienza nei tempi che tornano spesso nei commenti. È il motivo per cui i nostri clienti si affidano a noi da oltre quarant'anni.</p>
+    <div class="theme-tags reveal">
+      <span class="theme-tag">Professionalità</span>
+      <span class="theme-tag">Gentilezza</span>
+      <span class="theme-tag">Qualità</span>
+      <span class="theme-tag">Puntualità</span>
+    </div>
+    <a class="btn btn-ghost reveal" href="https://www.google.com/maps/place/?q=place_id:ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Leggi le recensioni su Google</a>
+  </div>
+</section>
+
+<section class="section section-dark" id="dove-siamo">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Dove siamo</p>
+      <h2>Vieni a trovarci a Capriolo</h2>
+    </div>
+    <div class="location-grid reveal">
+      <div class="map-frame">
+        <iframe src="https://www.google.com/maps?q=place_id:ChIJG1O5MMFngUcRlAMqcw1ZmFo&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mappa di Lavasecco Diandrea a Capriolo"></iframe>
+      </div>
+      <div class="hours-card">
+        <span class="status" id="statusBadge">Orario in verifica</span>
+        <div class="hours-row"><span>Lun – Ven</span><span>9:00–12:00 · 15:00–19:00</span></div>
+        <div class="hours-row"><span>Sabato</span><span>9:00–12:15</span></div>
+        <div class="hours-row"><span>Domenica</span><span>Chiuso</span></div>
+        <div class="contact-line">Via Calepio, 53/A – 25031 Capriolo (BS)</div>
+        <div class="contact-line"><a href="tel:+393780919691">+39 378 091 9691</a></div>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavasecco+Diandrea,+Via+Calepio+53A,+25031+Capriolo+BS&amp;destination_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Ottieni indicazioni</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#top" class="brand"><img src="logo.png" alt="Logo Lavasecco Diandrea" class="brand-logo">Lavasecco <span>Diandrea</span></a>
+    <address>Via Calepio, 53/A – 25031 Capriolo (BS)<br>+39 378 091 9691</address>
+    <p class="fine-print">© 2026 Lavasecco Diandrea. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const mainNav = document.getElementById('mainNav');
+menuToggle.addEventListener('click', () => {
+  const isOpen = mainNav.classList.toggle('is-open');
+  menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+});
+mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mainNav.classList.remove('is-open');
+  menuToggle.setAttribute('aria-expanded', 'false');
+}));
+
+const revealEls = document.querySelectorAll('.reveal');
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if ('IntersectionObserver' in window && !prefersReduced) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.add('is-visible'));
+}
+
+/* ====================================================================
+   AVVISO CHIUSURA / ORARI SPECIALI (es. ferie)
+   Per mostrare un avviso in cima al sito, scrivi il messaggio tra
+   i due apici inversi qui sotto, ad esempio:
+   const messaggioAvviso = `Chiuso per ferie dal 10 al 20 agosto. Riapriamo il 21.`;
+   Per NON mostrare nessun avviso, lascia gli apici vuoti così: ``
+   ==================================================================== */
+const messaggioAvviso = ``;
+
+if (messaggioAvviso.trim() !== "") {
+  const avvisoEl = document.getElementById('avviso-chiusura');
+  avvisoEl.querySelector('.avviso-testo').textContent = messaggioAvviso;
+  avvisoEl.hidden = false;
+}
+
+function updateStatus(){
+  const badge = document.getElementById('statusBadge');
+  if (messaggioAvviso.trim() !== "") {
+    badge.textContent = 'Chiuso - vedi avviso';
+    badge.classList.add('is-closed');
+    return;
+  }
+  const now = new Date();
+  const day = now.getDay();
+  const hour = now.getHours() + now.getMinutes() / 60;
+  let open = false;
+  if (day >= 1 && day <= 5) {
+    if ((hour >= 9 && hour < 12) || (hour >= 15 && hour < 19)) open = true;
+  } else if (day === 6) {
+    if (hour >= 9 && hour < 12.25) open = true;
+  }
+  if (open) {
+    badge.textContent = 'Aperto ora';
+    badge.classList.remove('is-closed');
+  } else {
+    badge.textContent = 'Chiuso ora';
+    badge.classList.add('is-closed');
+  }
+}
+updateStatus();
+</script>
+</body>
+</html>

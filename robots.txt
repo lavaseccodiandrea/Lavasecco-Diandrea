@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lavasecco-diandrea.netlify.app/sitemap.xml
