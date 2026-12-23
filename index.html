@@ -47,9 +47,9 @@
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "12:15" }
   ],
   "specialOpeningHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-24", "validThrough": "2026-12-24", "opens": "09:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-24", "validThrough": "2026-12-24", "opens": "09:00", "closes": "12:15" },
     { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-25", "validThrough": "2026-12-26", "opens": "00:00", "closes": "00:00" },
-    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-31", "validThrough": "2026-12-31", "opens": "09:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-31", "validThrough": "2026-12-31", "opens": "09:00", "closes": "12:15" },
     { "@type": "OpeningHoursSpecification", "validFrom": "2027-01-01", "validThrough": "2027-01-02", "opens": "00:00", "closes": "00:00" },
     { "@type": "OpeningHoursSpecification", "validFrom": "2027-01-06", "validThrough": "2027-01-06", "opens": "00:00", "closes": "00:00" }
   ]
@@ -413,15 +413,20 @@ if ('IntersectionObserver' in window && !prefersReduced) {
    a "mostraFino". Per una nuova chiusura cambia date e messaggio.
    ==================================================================== */
 const chiusure = [
-  { dal: '2026-12-24T12:00', al: '2026-12-28T09:00' },
-  { dal: '2026-12-31T12:00', al: '2027-01-04T09:00' },
+  { dal: '2026-12-24T12:15', al: '2026-12-28T09:00' },
+  { dal: '2026-12-31T12:15', al: '2027-01-04T09:00' },
   { dal: '2027-01-06T00:00', al: '2027-01-07T09:00' }
+];
+/* Aperture con orario diverso dal solito */
+const aperture = [
+  { dal: '2026-12-24T09:00', al: '2026-12-24T12:15' },
+  { dal: '2026-12-31T09:00', al: '2026-12-31T12:15' }
 ];
 const avvisi = [
   {
     mostraDal: '2026-12-23T00:00',
     mostraFino: '2027-01-04T09:00',
-    testo: 'Orari delle feste: 24 e 31 dicembre aperti solo la mattina (9:00–12:00). Chiusi il 25 e 26 dicembre e l\'1 e 2 gennaio. Riapriamo lunedì 4 gennaio. Chiusi anche il 6 gennaio. Buone feste!'
+    testo: 'Orari delle feste: 24 e 31 dicembre aperti solo la mattina (9:00–12:15). Chiusi il 25 e 26 dicembre e l\'1 e 2 gennaio. Riapriamo lunedì 4 gennaio. Chiusi anche il 6 gennaio. Buone feste!'
   },
   {
     mostraDal: '2027-01-04T09:00',
@@ -450,6 +455,7 @@ function updateStatus(){
   } else if (day === 6) {
     open = t >= '09:00' && t < '12:15';
   }
+  if (aperture.some(c => adesso >= c.dal && adesso < c.al)) open = true;
   if (chiusure.some(c => adesso >= c.dal && adesso < c.al)) open = false;
   badge.textContent = open ? 'Aperto ora' : 'Chiuso ora';
   badge.classList.toggle('is-closed', !open);
