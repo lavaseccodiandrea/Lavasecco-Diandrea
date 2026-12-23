@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lavasecco Diandrea – Lavanderia e Tintoria a Capriolo (BS) dal 1983</title>
-<meta name="description" content="Lavasecco Diandrea: lavanderia e tintoria di famiglia a Capriolo (BS) dal 1983. Lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni sartoriali. 4,7★ su Google, Via Calepio 53/A.">
+<meta name="description" content="Lavasecco Diandrea: lavanderia e tintoria di famiglia a Capriolo (BS) dal 1983. Lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni sartoriali. Via per Calepio 53/A.">
 <meta name="theme-color" content="#16212C">
-<link rel="canonical" href="https://lavasecco-diandrea.netlify.app/">
+<link rel="canonical" href="https://lavaseccodiandrea.github.io/Lavasecco-Diandrea/">
 <link rel="icon" type="image/png" href="logo.png">
 
 <meta property="og:type" content="business.business">
 <meta property="og:title" content="Lavasecco Diandrea – Lavanderia e Tintoria a Capriolo dal 1983">
-<meta property="og:description" content="Lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni sartoriali a conduzione familiare. 4,7★ su Google.">
-<meta property="og:url" content="https://lavasecco-diandrea.netlify.app/">
-<meta property="og:image" content="logo.png">
+<meta property="og:description" content="Lavaggio a secco, lavaggio ad acqua, stiratura, tintoria e piccole riparazioni sartoriali a conduzione familiare.">
+<meta property="og:url" content="https://lavaseccodiandrea.github.io/Lavasecco-Diandrea/">
+<meta property="og:image" content="https://lavaseccodiandrea.github.io/Lavasecco-Diandrea/logo.png">
 <meta property="og:locale" content="it_IT">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,12 +25,12 @@
   "@context": "https://schema.org",
   "@type": "DryCleaningOrLaundry",
   "name": "Lavasecco Diandrea",
-  "@id": "https://lavasecco-diandrea.netlify.app/",
-  "url": "https://lavasecco-diandrea.netlify.app/",
+  "@id": "https://lavaseccodiandrea.github.io/Lavasecco-Diandrea/",
+  "url": "https://lavaseccodiandrea.github.io/Lavasecco-Diandrea/",
   "telephone": "+39-378-091-9691",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Via Calepio, 53/A",
+    "streetAddress": "Via per Calepio, 53/A",
     "addressLocality": "Capriolo",
     "postalCode": "25031",
     "addressRegion": "BS",
@@ -41,15 +41,16 @@
     "latitude": 45.6398423,
     "longitude": 9.9303004
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "15"
-  },
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "12:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "15:00", "closes": "19:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "12:15" }
+  ],
+  "specialOpeningHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-24", "validThrough": "2026-12-24", "opens": "09:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-25", "validThrough": "2026-12-26", "opens": "00:00", "closes": "00:00" },
+    { "@type": "OpeningHoursSpecification", "validFrom": "2026-12-31", "validThrough": "2026-12-31", "opens": "09:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "validFrom": "2027-01-01", "validThrough": "2027-01-02", "opens": "00:00", "closes": "00:00" }
   ]
 }
 </script>
@@ -101,6 +102,10 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
 .btn-primary{ background:var(--brand-blue); color:var(--ink); }
 .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 12px 22px -10px rgba(0,172,240,.5); }
 .btn-ghost{ border:2px solid currentColor; }
+.btn-wa{ background:#25D366; color:var(--ink); }
+.hero-cta-left{ justify-content:flex-start; }
+.tempi{ margin-top:44px; padding:28px 26px; border:2px dashed rgba(255,255,255,.28); border-radius:14px; max-width:640px; }
+.tempi h3{ color:var(--brand-blue); font-size:1.3rem; }
 .hours-card .btn-primary{ margin-top:22px; }
 
 /* Topbar */
@@ -147,14 +152,6 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
 .tag-card h3{ font-size:1.12rem; margin-bottom:.35em; }
 .tag-card p{ font-size:.92rem; color:rgba(27,36,32,.75); margin:0; }
 
-/* Recensioni */
-.rating-block{ display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin:32px 0 26px; }
-.rating-number{ font-family:var(--font-display); font-size:4rem; font-weight:600; line-height:1; }
-.rating-stars{ color:var(--brand-blue-deep); font-size:1.3rem; letter-spacing:.06em; }
-.rating-count{ font-family:var(--font-mono); font-size:.85rem; color:var(--slate); }
-.theme-tags{ display:flex; flex-wrap:wrap; gap:10px; margin:26px 0 30px; }
-.theme-tag{ font-family:var(--font-mono); font-size:.8rem; padding:8px 16px; border:1.5px dashed var(--slate); border-radius:999px; color:var(--ink-2); }
-
 /* Dove siamo */
 .location-grid{ display:grid; grid-template-columns:1.2fr 1fr; gap:30px; align-items:stretch; margin-top:40px; }
 .map-frame{ border-radius:16px; overflow:hidden; border:3px solid var(--brand-blue); min-height:340px; }
@@ -163,7 +160,7 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
 .status{ display:inline-flex; align-items:center; gap:8px; font-weight:600; padding:6px 14px; border-radius:999px; font-size:.85rem; margin-bottom:22px; background:rgba(92,114,103,.15); color:var(--slate); }
 .status.is-closed{ background:rgba(139,58,58,.12); color:var(--thread); }
 .status::before{ content:""; width:8px; height:8px; border-radius:50%; background:currentColor; }
-.hours-row{ display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px dashed rgba(27,36,32,.2); font-family:var(--font-mono); font-size:.9rem; }
+.hours-row{ display:flex; flex-wrap:wrap; justify-content:space-between; column-gap:16px; padding:10px 0; border-bottom:1px dashed rgba(27,36,32,.2); font-family:var(--font-mono); font-size:.9rem; }
 .hours-row:last-of-type{ border-bottom:none; }
 .contact-line{ margin-top:18px; font-family:var(--font-mono); font-size:.92rem; }
 .contact-line a{ color:var(--ink); font-weight:600; text-decoration:underline; text-decoration-color:var(--brand-blue-deep); text-underline-offset:3px; }
@@ -237,10 +234,11 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
       <p class="eyebrow">Dal 1983</p>
       <h1>Lavasecco<br>Diandrea</h1>
       <p class="hero-sub">Lavanderia e tintoria di famiglia, con piccole riparazioni sartoriali, nel cuore della Franciacorta</p>
-      <p class="rating-line">4,7 ★ su Google · 15 recensioni</p>
+      <p class="rating-line">Consegna media in 2-3 giorni · urgenze su richiesta</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="tel:+393780919691">Chiama ora</a>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavasecco+Diandrea,+Via+Calepio+53A,+25031+Capriolo+BS&amp;destination_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Vieni a trovarci</a>
+        <a class="btn btn-wa" href="https://wa.me/393780919691" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavasecco+Diandrea,+Via+per+Calepio+53/A,+25031+Capriolo+BS&amp;destination_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Vieni a trovarci</a>
       </div>
     </div>
   </div>
@@ -255,8 +253,8 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
     </div>
     <div class="stat-row reveal">
       <div class="stat"><strong>40+</strong><span>anni di esperienza</span></div>
-      <div class="stat"><strong>4,7★</strong><span>valutazione Google</span></div>
-      <div class="stat"><strong>5</strong><span>servizi su misura</span></div>
+      <div class="stat"><strong>2-3 giorni</strong><span>tempi medi di consegna</span></div>
+      <div class="stat"><strong>9</strong><span>servizi su misura</span></div>
     </div>
   </div>
 </section>
@@ -266,7 +264,7 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
     <div class="section-head reveal">
       <p class="eyebrow">Servizi</p>
       <h2>Ogni trattamento, come un'etichetta di cura</h2>
-      <p>Cinque servizi pensati per la vita quotidiana e per i capi più delicati.</p>
+      <p>Dai capi di tutti i giorni a quelli più delicati e particolari.</p>
     </div>
     <div class="services-grid">
       <div class="tag-card reveal">
@@ -299,6 +297,35 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
         <h3>Piccole Riparazioni Sartoriali</h3>
         <p>Orli, aggiustamenti su misura e piccoli ritocchi per far durare più a lungo i tuoi vestiti.</p>
       </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 8 L7 13 L10 20 L13 18 L13 33 L27 33 L27 18 L30 20 L33 13 L25 8 L20 13 Z"/><line x1="20" y1="13" x2="20" y2="33"/></svg>
+        <h3>Pelle e Camoscio</h3>
+        <p>Pulitura di capi in pelle e camoscio, materiali delicati che richiedono cure specifiche.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="8" x2="34" y2="8"/><path d="M9 8 L9 33 L16 33 Q18 20 18 8"/><path d="M31 8 L31 33 L24 33 Q22 20 22 8"/></svg>
+        <h3>Tende e Tessuti Speciali</h3>
+        <p>Tende, biancheria da letto e tessuti speciali per la casa.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="11" width="28" height="18"/><rect x="11" y="16" width="18" height="8"/><path d="M6 14 H3 M6 20 H3 M6 26 H3 M34 14 H37 M34 20 H37 M34 26 H37"/></svg>
+        <h3>Tappeti</h3>
+        <p>Lavaggio di tappeti, con il trattamento scelto in base al materiale.</p>
+      </div>
+      <div class="tag-card reveal">
+        <span class="hangtag-hole"></span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 7 L7 12 L5 30 L11 31 L12 21 L12 34 L28 34 L28 21 L29 31 L35 30 L33 12 L26 7 Q20 12 14 7 Z"/><path d="M20 11 V34 M12 25 H28"/></svg>
+        <h3>Capi Tecnici e Particolari</h3>
+        <p>Capi tecnici e capi che richiedono attenzioni speciali: portaceli e valutiamo insieme il trattamento.</p>
+      </div>
+    </div>
+    <div class="tempi reveal">
+      <h3>Tempi di consegna</h3>
+      <p>In media <strong>2-3 giorni</strong>. Hai fretta? Puoi richiedere l'urgenza: chiamaci o scrivici e ti diciamo se riusciamo.</p>
+      <a class="btn btn-wa" href="https://wa.me/393780919691" target="_blank" rel="noopener">Richiedi un'urgenza su WhatsApp</a>
     </div>
   </div>
 </section>
@@ -307,25 +334,11 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Recensioni</p>
-      <h2>La fiducia dei nostri clienti</h2>
+      <h2>Ti sei trovato bene da noi?</h2>
+      <p>Raccontalo su Google: bastano pochi secondi e per noi è un grande aiuto.</p>
     </div>
-    <div class="rating-block reveal">
-      <span class="rating-number">4,7</span>
-      <div>
-        <div class="rating-stars">★★★★★</div>
-        <div class="rating-count">15 recensioni su Google</div>
-      </div>
-    </div>
-    <p class="reveal">Chi lascia una recensione racconta quasi sempre la stessa storia: qualità, gentilezza e serietà, capo dopo capo — con onestà ed efficienza nei tempi che tornano spesso nei commenti. È il motivo per cui i nostri clienti si affidano a noi da oltre quarant'anni.</p>
-    <div class="theme-tags reveal">
-      <span class="theme-tag">Professionalità</span>
-      <span class="theme-tag">Gentilezza</span>
-      <span class="theme-tag">Qualità</span>
-      <span class="theme-tag">Puntualità</span>
-    </div>
-    <div class="hero-cta reveal">
-      <a class="btn btn-primary" href="https://search.google.com/local/writereview?placeid=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Lascia una recensione</a>
-      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Lavasecco+Diandrea&amp;query_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Leggi le recensioni su Google</a>
+    <div class="hero-cta hero-cta-left reveal">
+      <a class="btn btn-primary" href="https://search.google.com/local/writereview?placeid=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Lascia una recensione su Google</a>
     </div>
   </div>
 </section>
@@ -338,16 +351,17 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
     </div>
     <div class="location-grid reveal">
       <div class="map-frame">
-        <iframe src="https://www.google.com/maps?q=Lavasecco+Diandrea,+Via+Calepio+53A,+25031+Capriolo+BS&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mappa di Lavasecco Diandrea a Capriolo"></iframe>
+        <iframe src="https://www.google.com/maps?q=Lavasecco+Diandrea,+Via+per+Calepio+53/A,+25031+Capriolo+BS&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mappa di Lavasecco Diandrea a Capriolo"></iframe>
       </div>
       <div class="hours-card">
         <span class="status" id="statusBadge">Orario in verifica</span>
         <div class="hours-row"><span>Lun – Ven</span><span>9:00–12:00 · 15:00–19:00</span></div>
         <div class="hours-row"><span>Sabato</span><span>9:00–12:15</span></div>
         <div class="hours-row"><span>Domenica</span><span>Chiuso</span></div>
-        <div class="contact-line">Via Calepio, 53/A – 25031 Capriolo (BS)</div>
+        <div class="contact-line">Via per Calepio, 53/A – 25031 Capriolo (BS)</div>
         <div class="contact-line"><a href="tel:+393780919691">+39 378 091 9691</a></div>
-        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavasecco+Diandrea,+Via+Calepio+53A,+25031+Capriolo+BS&amp;destination_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Ottieni indicazioni</a>
+        <div class="contact-line"><a href="https://wa.me/393780919691" target="_blank" rel="noopener">Contattaci su WhatsApp</a></div>
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavasecco+Diandrea,+Via+per+Calepio+53/A,+25031+Capriolo+BS&amp;destination_place_id=ChIJG1O5MMFngUcRlAMqcw1ZmFo" target="_blank" rel="noopener">Ottieni indicazioni</a>
       </div>
     </div>
   </div>
@@ -358,7 +372,7 @@ a:focus-visible, button:focus-visible{ outline:3px solid var(--brand-blue); outl
 <footer class="footer">
   <div class="container">
     <a href="#top" class="brand"><img src="logo.png" alt="Logo Lavasecco Diandrea" class="brand-logo">Lavasecco <span>Diandrea</span></a>
-    <address>Via Calepio, 53/A – 25031 Capriolo (BS)<br>+39 378 091 9691</address>
+    <address>Via per Calepio, 53/A – 25031 Capriolo (BS)<br>+39 378 091 9691</address>
     <p class="fine-print">© 2026 Lavasecco Diandrea. Tutti i diritti riservati.</p>
   </div>
 </footer>
@@ -392,44 +406,45 @@ if ('IntersectionObserver' in window && !prefersReduced) {
 }
 
 /* ====================================================================
-   AVVISO CHIUSURA / ORARI SPECIALI (es. ferie)
-   Per mostrare un avviso in cima al sito, scrivi il messaggio tra
-   i due apici inversi qui sotto, ad esempio:
-   const messaggioAvviso = `Chiuso per ferie dal 10 al 20 agosto. Riapriamo il 21.`;
-   Per NON mostrare nessun avviso, lascia gli apici vuoti così: ``
+   CHIUSURE (ferie, festività)
+   Ogni riga: dal = inizio chiusura, al = riapertura (ora italiana).
+   L'avviso in cima al sito compare da "mostraDal" e sparisce da solo
+   a "mostraFino". Per una nuova chiusura cambia date e messaggio.
    ==================================================================== */
-const messaggioAvviso = ``;
+const chiusure = [
+  { dal: '2026-12-24T12:00', al: '2026-12-28T09:00' },
+  { dal: '2026-12-31T12:00', al: '2027-01-04T09:00' }
+];
+const avviso = {
+  mostraDal: '2026-12-23T00:00',
+  mostraFino: '2027-01-04T09:00',
+  testo: 'Orari delle feste: 24 e 31 dicembre aperti solo la mattina (9:00–12:00). Chiusi il 25 e 26 dicembre e l\'1 e 2 gennaio. Riapriamo lunedì 4 gennaio. Buone feste!'
+};
 
-if (messaggioAvviso.trim() !== "") {
-  const avvisoEl = document.getElementById('avviso-chiusura');
-  avvisoEl.querySelector('.avviso-testo').textContent = messaggioAvviso;
-  avvisoEl.hidden = false;
+function oraItaliana(){
+  return new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Rome' }).replace(' ', 'T').slice(0, 16);
 }
 
 function updateStatus(){
+  const adesso = oraItaliana();
+  const avvisoEl = document.getElementById('avviso-chiusura');
+  avvisoEl.querySelector('.avviso-testo').textContent = avviso.testo;
+  avvisoEl.hidden = !(adesso >= avviso.mostraDal && adesso < avviso.mostraFino);
+
   const badge = document.getElementById('statusBadge');
-  if (messaggioAvviso.trim() !== "") {
-    badge.textContent = 'Chiuso - vedi avviso';
-    badge.classList.add('is-closed');
-    return;
-  }
-  const now = new Date();
-  const day = now.getDay();
-  const hour = now.getHours() + now.getMinutes() / 60;
+  const day = new Date(adesso.slice(0, 10) + 'T12:00:00Z').getUTCDay();
+  const t = adesso.slice(11);
   let open = false;
   if (day >= 1 && day <= 5) {
-    if ((hour >= 9 && hour < 12) || (hour >= 15 && hour < 19)) open = true;
+    open = (t >= '09:00' && t < '12:00') || (t >= '15:00' && t < '19:00');
   } else if (day === 6) {
-    if (hour >= 9 && hour < 12.25) open = true;
+    open = t >= '09:00' && t < '12:15';
   }
-  if (open) {
-    badge.textContent = 'Aperto ora';
-    badge.classList.remove('is-closed');
-  } else {
-    badge.textContent = 'Chiuso ora';
-    badge.classList.add('is-closed');
-  }
+  if (chiusure.some(c => adesso >= c.dal && adesso < c.al)) open = false;
+  badge.textContent = open ? 'Aperto ora' : 'Chiuso ora';
+  badge.classList.toggle('is-closed', !open);
 }
+setInterval(updateStatus, 60000);
 updateStatus();
 </script>
 </body>
